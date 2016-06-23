@@ -9,6 +9,8 @@ Totally (or almost totally) broken:
   * [#447](https://github.com/soimort/you-get/issues/447)
 * **Sina**
   * [#500](https://github.com/soimort/you-get/issues/500)
+* **IQiyi**
+  * [#1211](https://github.com/soimort/you-get/issues/1211)
 
 Somebody may have a solution, confirming or waiting for pull requests:
 
