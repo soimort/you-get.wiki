@@ -5,8 +5,6 @@ Totally (or almost totally) broken:
   * [#558](https://github.com/soimort/you-get/issues/558), [#571](https://github.com/soimort/you-get/issues/571)
 * **CNTV**
   * [#14](https://github.com/soimort/you-get/issues/14), [#166](https://github.com/soimort/you-get/issues/166), [#654](https://github.com/soimort/you-get/issues/654)
-* **PPTV**
-  * [#447](https://github.com/soimort/you-get/issues/447)
 * **Sina**
   * [#500](https://github.com/soimort/you-get/issues/500)
 * **IQiyi**
