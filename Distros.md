@@ -1,5 +1,13 @@
 Please feel free to add to this list.
 
+## Alpine Linux
+
+Available in `testing`:
+
+```
+$ sudo apk add you-get
+```
+
 ## Arch Linux
 
 Available in `community`:
