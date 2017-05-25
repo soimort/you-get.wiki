@@ -3,8 +3,6 @@ Totally (or almost totally) broken:
 
 * **Baidu**
   * [#558](https://github.com/soimort/you-get/issues/558), [#571](https://github.com/soimort/you-get/issues/571)
-* **CNTV**
-  * [#14](https://github.com/soimort/you-get/issues/14), [#166](https://github.com/soimort/you-get/issues/166), [#654](https://github.com/soimort/you-get/issues/654)
 * **IQiyi**
   * [#1211](https://github.com/soimort/you-get/issues/1211)
 
