@@ -26,7 +26,11 @@
         * `sys.stdout = open(sys.stdout.fileno(), mode='w', encoding='utf8', buffering=1)`
     * Save it to `C:/git-sdk-64/mingw64/lib/python3.5/site-packages/sitecustomize.py`
 
-汉语最后翻译日期：2016年03月20日
+* Q: 'width' 'height' 'auto' not exist?
+
+* A: Please quote the URL. This is a bug from the implementation of the Bash.
+
+汉语最后翻译日期：2017年07月02日
 
 * Q: Windows下编码问题。
 
@@ -57,3 +61,7 @@
         * `import sys`
         * `sys.stdout = open(sys.stdout.fileno(), mode='w', encoding='utf8', buffering=1)`
     * 將它存到 `C:/git-sdk-64/mingw64/lib/python3.5/site-packages/sitecustomize.py`
+
+* Q: 'width' 'height' 'auto' 不存在？
+
+* A: 请对URL加引号。
