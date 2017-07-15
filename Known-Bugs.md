@@ -1,10 +1,17 @@
 
 Totally (or almost totally) broken:
 
-* **Baidu**
-  * [#558](https://github.com/soimort/you-get/issues/558), [#571](https://github.com/soimort/you-get/issues/571)
-* **IQiyi**
+* **Netease Music**
+  * [#2074](https://github.com/soimort/you-get/issues/2074)
+* **Dilidili**
+  * [#2143](https://github.com/soimort/you-get/issues/2143)
+
+Defected:
+
+* **IQiyi** (Different API, some videos inaccessible)
   * [#1211](https://github.com/soimort/you-get/issues/1211)
+* **QQ** (Downloading speed Limitation)
+  * [#1855](https://github.com/soimort/you-get/issues/1855)
 
 Somebody may have a solution, confirming or waiting for pull requests:
 
