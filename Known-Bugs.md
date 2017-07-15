@@ -1,10 +1,12 @@
-
 Totally (or almost totally) broken:
 
 * **Netease Music**
   * [#2074](https://github.com/soimort/you-get/issues/2074)
 * **Dilidili**
   * [#2143](https://github.com/soimort/you-get/issues/2143)
+* **Douyu**
+  * [#2093](https://github.com/soimort/you-get/issues/2093)
+ 
 
 Defected:
 
