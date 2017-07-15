@@ -11,7 +11,7 @@ Totally (or almost totally) broken:
 Defected:
 
 * **IQiyi** (Different API, some videos inaccessible)
-  * [#1211](https://github.com/soimort/you-get/issues/1211)
+  * [#1861](https://github.com/soimort/you-get/issues/1861)
 * **QQ** (Downloading speed Limitation)
   * [#1855](https://github.com/soimort/you-get/issues/1855)
 
