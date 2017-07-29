@@ -21,7 +21,8 @@ Solution: Perhaps you can switch to a better console emulator, ```cmder``` for i
 F.I. the URL is ```http://www.icourses.cn/jpk/changeforVideo.action?resId=722918&courseId=5929&firstShowFlag=2```
 ```
 you-get http://www.icourses.cn/jpk/changeforVideo.action?resId=722918&courseId=5929&firstShowFlag=2
-``` won't work. 
+``` 
+won't work. 
 What ```you-get``` received is ```http://www.icourses.cn/jpk/changeforVideo.action?resId=722918```
 You have to quote the URL like 
 ```
