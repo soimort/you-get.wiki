@@ -23,3 +23,7 @@ You have to quote the URL like
 ```you-get "http://www.icourses.cn/jpk/changeforVideo.action?resId=722918&courseId=5929&firstShowFlag=2" ```
 
 NOTE: On the homepage URLs are single quoted, which won't work with ```cmd.exe```.
+
+3. What is ```PATH```
+
+Check [this](https://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them)
