@@ -6,8 +6,9 @@ Totally (or almost totally) broken:
   * [#2143](https://github.com/soimort/you-get/issues/2143)
 * **Douyu**
   * [#2093](https://github.com/soimort/you-get/issues/2093)
+* **Fention**
+  * [#2315](https://github.com/soimort/you-get/issues/2315)
  
-
 Defected:
 
 * **IQiyi** (Different API, some videos inaccessible)
