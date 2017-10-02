@@ -68,4 +68,4 @@ $ you-get --itag=137 'https://www.youtube.com/watch?v=A6g0ncregRc'
 
 ## What are these "itag"s?
 
-See <https://en.wikipedia.org/wiki/YouTube#Quality_and_formats>.
+See <https://en.wikipedia.org/w/index.php?title=YouTube&oldid=800910021#Quality_and_formats>.
