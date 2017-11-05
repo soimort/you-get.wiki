@@ -30,7 +30,12 @@
 
 * A: Please quote the URL. This is a bug from the implementation of the Bash.
 
-汉语最后翻译日期：2017年07月02日
+* Q: I got ````ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed```?
+
+* A: Kindly refer to #1710 .
+
+
+汉语最后翻译日期：2017年11月04日
 
 * Q: Windows下编码问题。
 
@@ -65,3 +70,7 @@
 * Q: 'width' 'height' 'auto' 不存在？
 
 * A: 请对URL加引号。
+
+* Q: macOS下出现 ````ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed```?
+
+* A: 看 #1710 .
