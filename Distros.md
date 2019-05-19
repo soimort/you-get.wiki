@@ -19,7 +19,7 @@ $ sudo pacman -S you-get
 Or from AUR:
 
 ```
-$ yaourt -S you-get-git
+$ yay -S you-get-git
 ```
 
 ## Ubuntu
