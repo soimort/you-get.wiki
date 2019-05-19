@@ -34,4 +34,4 @@ $ sudo apt-get install you-get
 
 ## Slackware
 
-From the SlackBuilds Repository: https://slackbuilds.org/repository/14.1/network/you-get/
+From the SlackBuilds Repository: https://slackbuilds.org/repository/14.2/network/you-get/
